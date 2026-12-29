@@ -1,0 +1,10 @@
+Human_Chr,Bin_Mb,Protein_Coding_Genes,SegDup_Pct,Repeat_Total_Pct,Breaking_Mammals_N138,k5_Fitch_HumanPath_Branches,k5_Fitch_NonHuman_Loss,k5_GSC_Weighted_Break_Pct,k5_OrderBoot_Ge20_Pct,Univ_Raw_Species_Broken,Fitch_Indep_Branches_Total,Fitch_Human_Path_Branches,Fitch_NonHuman_Loss_Branches,Fitch_NonHuman_GainRev_Branches,Fitch_Shared_Internal_Branches,Fitch_Indep_Terminal_Branches,Fitch_DeNovo_Orders,Sankoff_NonHuman_Loss_Branches,OrderBoot_RawGe20_Pct,PhyloBranchBoot_Ge3_Pct,Univ_Inflation_Ratio
+16,28,25,36.414,59.8661,136,1,0,98.51,100.0,7,6,0,6,0,1,5,4,6,2.2,88.1,1.17
+16,29,24,60.17,52.4178,133,1,1,96.97,100.0,27,20,3,15,2,2,13,6,20,95.6,98.6,1.35
+16,30,46,15.9406,56.325,136,1,0,98.51,100.0,12,6,2,4,0,2,2,2,6,59.7,73.8,2.0
+17,15,11,33.335,50.7202,128,1,2,91.79,100.0,36,13,1,5,7,2,3,4,14,99.9,84.7,2.77
+17,16,11,29.2794,55.074,136,1,0,99.0,100.0,130,5,2,2,1,1,1,2,3,100.0,33.1,26.0
+17,17,12,1.9158,43.6352,4,0,2,4.03,1.2,27,7,0,7,0,3,4,4,7,80.5,95.6,3.86
+17,18,20,46.6945,47.8014,42,3,0,42.67,95.6,26,10,3,5,2,3,2,3,6,87.1,77.2,2.6
+17,19,13,22.3325,57.2909,18,1,10,27.57,94.8,36,17,1,16,0,9,7,10,16,99.9,100.0,2.12
+17,20,3,57.952,51.6294,126,1,2,90.7,100.0,118,10,1,7,2,2,5,2,7,100.0,74.5,11.8

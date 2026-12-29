@@ -1,0 +1,14 @@
+Model_Metric,Column,N_Species,Median,Boot_CI95_Low,Boot_CI95_High,IQR_Low,IQR_High
+Homogeneous Binary F_eff (slots),Homog_Feff,138,331.7411,324.9714,346.7329,298.6597,432.3587
+Homogeneous Binary F_eff (%),Homog_Fragile_Pct,138,2.0314,1.98,2.1288,1.8258,2.6389
+Continuous Gamma shape alpha,Gamma_alpha,138,0.0158,0.0153,0.0165,0.0141,0.0197
+Continuous Gamma CV,Gamma_CV,138,7.904,7.7322,8.0245,7.0829,8.3787
+Gamma: slots carrying top 50% breaks (%),Gamma_Top50_Break_Slots_Pct,138,0.594,0.5773,0.619,0.5272,0.7358
+Gamma: slots carrying top 80% breaks (%),Gamma_Top80_Break_Slots_Pct,138,1.7574,1.704,1.8328,1.5635,2.1758
+Gamma: slots carrying top 90% breaks (%),Gamma_Top90_Break_Slots_Pct,138,2.7329,2.6508,2.8544,2.4343,3.3803
+Continuous Log-Normal sigma,LogNorm_sigma,138,2.5877,2.5639,2.6098,2.5158,2.6453
+Log-Normal: slots carrying top 50% breaks (%),LogNorm_Top50_Break_Slots_Pct,138,0.5569,0.5257,0.5896,0.4807,0.6658
+Log-Normal: slots carrying top 80% breaks (%),LogNorm_Top80_Break_Slots_Pct,138,4.284,4.0952,4.4889,3.8153,4.936
+Log-Normal: slots carrying top 90% breaks (%),LogNorm_Top90_Break_Slots_Pct,138,9.9512,9.5835,10.3479,9.0311,11.2002
+Leaky Two-Tier (90/10) hot tier (%),Leaky90_10_Pct,138,1.5843,1.5405,1.6551,1.4214,2.0508
+Leaky Two-Tier (80/20) hot tier (%),Leaky80_20_Pct,138,1.1902,1.1579,1.2448,1.0653,1.5158

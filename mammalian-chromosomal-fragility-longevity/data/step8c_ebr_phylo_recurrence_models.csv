@@ -1,0 +1,49 @@
+Model,Model_Type,N,R2_or_PseudoR2,Predictor,Beta_or_IRR,SE,Z_stat,P_value
+"M_Phylo1: log1p(k5 Non-Human Loss Branches) [Track A, Exact k_min=5]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2671,log_Genes,0.2518,0.0727,3.46,0.0005342048440416036
+"M_Phylo1: log1p(k5 Non-Human Loss Branches) [Track A, Exact k_min=5]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2671,log_Anchors,0.074,0.0731,1.01,0.3110666115202104
+"M_Phylo1: log1p(k5 Non-Human Loss Branches) [Track A, Exact k_min=5]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2671,GC_Pct,-0.0229,0.0222,-1.03,0.3024881912209978
+"M_Phylo1: log1p(k5 Non-Human Loss Branches) [Track A, Exact k_min=5]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2671,Repeat_Total_Pct,0.1105,0.0175,6.3,2.898348602068377e-10
+"M_Phylo1: log1p(k5 Non-Human Loss Branches) [Track A, Exact k_min=5]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2671,log_SegDup,0.0285,0.0221,1.29,0.1964534423601373
+"M_Phylo1: log1p(k5 Non-Human Loss Branches) [Track A, Exact k_min=5]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2671,Spatial_Lag1,0.2984,0.0246,12.12,8.271745560322965e-34
+"M_Phylo2: log1p(Adj Non-Human Loss Branches) [Track B, Fitch]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2782,log_Genes,-0.0859,0.0638,-1.35,0.178249931894787
+"M_Phylo2: log1p(Adj Non-Human Loss Branches) [Track B, Fitch]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2782,log_Anchors,0.5349,0.0651,8.22,2.021114837929789e-16
+"M_Phylo2: log1p(Adj Non-Human Loss Branches) [Track B, Fitch]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2782,GC_Pct,0.0123,0.0241,0.51,0.6111556383087191
+"M_Phylo2: log1p(Adj Non-Human Loss Branches) [Track B, Fitch]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2782,Repeat_Total_Pct,0.1036,0.018,5.74,9.397558171168119e-09
+"M_Phylo2: log1p(Adj Non-Human Loss Branches) [Track B, Fitch]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2782,log_SegDup,0.1111,0.0204,5.45,4.914919434385642e-08
+"M_Phylo2: log1p(Adj Non-Human Loss Branches) [Track B, Fitch]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2782,Spatial_Lag1,0.1003,0.0235,4.26,2.0445309991725348e-05
+"M_Phylo3: log1p(Adj Non-Human Loss Branches) [Track B, Sankoff 2:1]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3034,log_Genes,-0.05,0.0678,-0.74,0.46068323533833533
+"M_Phylo3: log1p(Adj Non-Human Loss Branches) [Track B, Sankoff 2:1]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3034,log_Anchors,0.5153,0.0694,7.42,1.1764297412603743e-13
+"M_Phylo3: log1p(Adj Non-Human Loss Branches) [Track B, Sankoff 2:1]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3034,GC_Pct,0.0222,0.0239,0.93,0.3545760180604627
+"M_Phylo3: log1p(Adj Non-Human Loss Branches) [Track B, Sankoff 2:1]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3034,Repeat_Total_Pct,0.1048,0.0173,6.07,1.2954337536878902e-09
+"M_Phylo3: log1p(Adj Non-Human Loss Branches) [Track B, Sankoff 2:1]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3034,log_SegDup,0.1137,0.0204,5.57,2.593745018182862e-08
+"M_Phylo3: log1p(Adj Non-Human Loss Branches) [Track B, Sankoff 2:1]",OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3034,Spatial_Lag1,0.1006,0.0238,4.22,2.4708947230652982e-05
+M_Phylo4: log1p(Pure Terminal-Branch Losses) [Zero Shared Ancestry],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2188,log_Genes,-0.0939,0.0656,-1.43,0.15237869066408896
+M_Phylo4: log1p(Pure Terminal-Branch Losses) [Zero Shared Ancestry],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2188,log_Anchors,0.4819,0.0656,7.34,2.0601857528926515e-13
+M_Phylo4: log1p(Pure Terminal-Branch Losses) [Zero Shared Ancestry],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2188,GC_Pct,0.0278,0.0266,1.04,0.29610442879369336
+M_Phylo4: log1p(Pure Terminal-Branch Losses) [Zero Shared Ancestry],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2188,Repeat_Total_Pct,0.0817,0.0176,4.65,3.3159066630596964e-06
+M_Phylo4: log1p(Pure Terminal-Branch Losses) [Zero Shared Ancestry],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2188,log_SegDup,0.0956,0.0208,4.59,4.4682550800833546e-06
+M_Phylo4: log1p(Pure Terminal-Branch Losses) [Zero Shared Ancestry],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.2188,Spatial_Lag1,0.0652,0.0251,2.6,0.009355381661106598
+M_Phylo5: log1p(k5 GSC Weighted Break %) [N_eff = 82.19],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3232,log_Genes,0.1322,0.0726,1.82,0.06838832685853642
+M_Phylo5: log1p(k5 GSC Weighted Break %) [N_eff = 82.19],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3232,log_Anchors,0.2305,0.0745,3.09,0.0019687692773592484
+M_Phylo5: log1p(k5 GSC Weighted Break %) [N_eff = 82.19],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3232,GC_Pct,0.0369,0.0218,1.69,0.09054466457829678
+M_Phylo5: log1p(k5 GSC Weighted Break %) [N_eff = 82.19],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3232,Repeat_Total_Pct,0.1427,0.0185,7.71,1.2448968349918635e-14
+M_Phylo5: log1p(k5 GSC Weighted Break %) [N_eff = 82.19],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3232,log_SegDup,0.1379,0.0236,5.84,5.103785402221791e-09
+M_Phylo5: log1p(k5 GSC Weighted Break %) [N_eff = 82.19],OLS-HAC(5) + SpatialLag + ChrFE,2938,0.3232,Spatial_Lag1,0.2171,0.0256,8.47,2.522300499747854e-17
+M_NB1: NegBin GLM — Adj Non-Human Loss Branches (Count) (alpha=0.94),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2217,log_Genes,0.0383,0.1068,0.36,0.7200103369003359
+M_NB1: NegBin GLM — Adj Non-Human Loss Branches (Count) (alpha=0.94),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2217,log_Anchors,0.5234,0.1089,4.81,1.5443111180208102e-06
+M_NB1: NegBin GLM — Adj Non-Human Loss Branches (Count) (alpha=0.94),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2217,GC_Pct,0.0188,0.0342,0.55,0.5822296280451302
+M_NB1: NegBin GLM — Adj Non-Human Loss Branches (Count) (alpha=0.94),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2217,Repeat_Total_Pct,0.1897,0.037,5.13,2.8634458352052066e-07
+M_NB1: NegBin GLM — Adj Non-Human Loss Branches (Count) (alpha=0.94),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2217,log_SegDup,0.1308,0.0262,4.99,5.957044597076568e-07
+M_NB1: NegBin GLM — Adj Non-Human Loss Branches (Count) (alpha=0.94),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2217,Spatial_Lag1,0.1014,0.023,4.41,1.0461061282413965e-05
+M_NB2: NegBin GLM — Pure Terminal-Branch Losses (Count) (alpha=0.83),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.1868,log_Genes,0.0075,0.1043,0.07,0.9425300961149952
+M_NB2: NegBin GLM — Pure Terminal-Branch Losses (Count) (alpha=0.83),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.1868,log_Anchors,0.4943,0.1053,4.7,2.6573191750107274e-06
+M_NB2: NegBin GLM — Pure Terminal-Branch Losses (Count) (alpha=0.83),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.1868,GC_Pct,0.0475,0.0364,1.31,0.19159666132858544
+M_NB2: NegBin GLM — Pure Terminal-Branch Losses (Count) (alpha=0.83),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.1868,Repeat_Total_Pct,0.1546,0.0369,4.19,2.834713797422358e-05
+M_NB2: NegBin GLM — Pure Terminal-Branch Losses (Count) (alpha=0.83),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.1868,log_SegDup,0.0991,0.0272,3.65,0.0002659299931585554
+M_NB2: NegBin GLM — Pure Terminal-Branch Losses (Count) (alpha=0.83),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.1868,Spatial_Lag1,0.0612,0.0245,2.5,0.012352842391392326
+M_NB3: NegBin GLM — k5 Non-Human Loss Branches (Count) (alpha=0.68),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2569,log_Genes,0.3953,0.097,4.08,4.548578091923796e-05
+M_NB3: NegBin GLM — k5 Non-Human Loss Branches (Count) (alpha=0.68),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2569,log_Anchors,-0.032,0.0994,-0.32,0.7477541662075842
+M_NB3: NegBin GLM — k5 Non-Human Loss Branches (Count) (alpha=0.68),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2569,GC_Pct,-0.0073,0.0335,-0.22,0.826287939085478
+M_NB3: NegBin GLM — k5 Non-Human Loss Branches (Count) (alpha=0.68),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2569,Repeat_Total_Pct,0.1707,0.0288,5.92,3.21435145676999e-09
+M_NB3: NegBin GLM — k5 Non-Human Loss Branches (Count) (alpha=0.68),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2569,log_SegDup,0.0744,0.0296,2.51,0.012033543858212835
+M_NB3: NegBin GLM — k5 Non-Human Loss Branches (Count) (alpha=0.68),NegBin GLM (HC3) + SpatialLag + ChrFE,2938,0.2569,Spatial_Lag1,0.3862,0.0242,15.99,1.6007692103503913e-57

@@ -1,0 +1,4 @@
+Posterior_Set,Description,N_Trees,Matched_Species_Total,Matched_Primary_Eutheria,Unique_Pruned_Topologies,Median_Norm_RF_vs_MCC,Range_Norm_RF_vs_MCC,Median_Pairwise_Norm_RF,N_Atlantogenata,N_Exafroplacentalia,N_Epitheria,N_Other_Backbone,N_Euarchonta_ScandPrim,N_Scand_Basal_EG
+NDexp_Completed_100,"Node-Dated Completed (5,911sp)",100,140,126,5,0.0072,0.0000–0.0145,0.0072,51,49,0,0,0,0
+FBD_Completed_100,"Tip-Dated FBD Zhou Backbone (5,911sp)",100,140,126,5,0.0072,0.0000–0.0145,0.0072,53,47,0,0,0,0
+DNAonly_topoFree_100,"DNA-Only Unconstrained Topology (4,098sp)",100,140,126,30,0.0145,0.0000–0.0362,0.0145,60,40,0,0,0,0

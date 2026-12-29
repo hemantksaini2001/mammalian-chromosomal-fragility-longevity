@@ -1,0 +1,10 @@
+Test,n_Species,Lambda,Beta,SE,CI95_Low,CI95_High,p_Value
+Baseline: BRR_k5 (Primary Eutheria),126,1.0,-0.031,0.0266,-0.0831,0.0211,0.24561
+Boundary-free logit(BRR − 1) (n = 126),126,1.0,-0.1468,0.1243,-0.3905,0.0969,0.23993
+Exclude Divergence > 85 Myr: BRR_k5,120,1.0,-0.0314,0.0275,-0.0853,0.0225,0.25649
+Exclude Divergence > 80 Myr: BRR_k5,41,0.8083,-0.0721,0.0933,-0.255,0.1108,0.44455
+Exclude BRR > 1.75: BRR_k5,121,1.0,-0.0224,0.0171,-0.056,0.0111,0.19259
+Exclude BRR > 1.70: BRR_k5,113,1.0,-0.0194,0.0173,-0.0534,0.0146,0.26585
+Exclude BRR > 1.65: BRR_k5,111,1.0,-0.0156,0.0173,-0.0495,0.0184,0.3705
+Fine Resolution BRR_k3 (median 1.481),126,1.0,-0.0269,0.0266,-0.0791,0.0252,0.31359
+Coarse Resolution BRR_k10 (median 1.561),126,1.0,-0.029,0.0296,-0.087,0.0289,0.32774

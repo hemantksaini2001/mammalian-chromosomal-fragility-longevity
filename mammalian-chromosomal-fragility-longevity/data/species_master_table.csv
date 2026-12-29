@@ -1,0 +1,21 @@
+Clade,Group,Species,Common_Name,TaxID,RefSeq_Accession,Assembly_Name,Assembly_Level,Release_Date,Scaffold_N50_Mb,Contig_N50_Mb,Protein_Coding_Genes,AnAge_Max_Longevity_Yrs,AnAge_Adult_Weight_g,Longevity_Quotient_LQ,AnAge_Data_Quality
+Rodentia,Long-Lived,Sciurus carolinensis,Eastern gray squirrel,30640,GCF_902686445.1,mSciCar1.2,Chromosome,2020-07-31,148.23,13.98,21959,23.6,533.0,1.85,acceptable
+Rodentia,Long-Lived,Castor canadensis,American beaver,51338,GCF_047511655.1,mCasCan1.hap1v2,Chromosome,2025-02-10,158.97,59.38,20783,23.4,20250.0,1.05,acceptable
+Rodentia,Short-Lived,Mus musculus,House mouse,10090,GCF_000001635.27,GRCm39,Chromosome,2020-06-24,106.15,59.46,22198,4.0,20.5,0.52,high
+Rodentia,Short-Lived,Rattus norvegicus,Brown rat,10116,GCF_036323735.1,GRCr8,Chromosome,2024-01-31,137.01,64.25,23209,3.8,300.0,0.33,acceptable
+Chiroptera/Eulipotyphla,Long-Lived,Rhinolophus ferrumequinum,Greater horseshoe bat,59479,GCF_004115265.2,mRhiFer1_v1.p,Chromosome,2019-05-16,88.03,31.9,19652,30.5,22.875,3.87,acceptable
+Chiroptera/Eulipotyphla,Long-Lived,Myotis daubentonii,Daubenton's bat,98922,GCF_963259705.2,mMyoDau2.hap1.2,Chromosome,2025-04-09,101.54,28.72,20112,28.0,8.5,4.14,acceptable
+Chiroptera/Eulipotyphla,Short-Lived,Sorex araneus,Eurasian shrew,42254,GCF_027595985.1,mSorAra2.pri,Chromosome,2023-01-09,374.36,4.02,20687,3.2,9.0,0.47,acceptable
+Chiroptera/Eulipotyphla,Short-Lived,Suncus etruscus,Etruscan shrew,109475,GCF_024139225.1,mSunEtr1.pri.cur,Chromosome,2022-07-06,131.95,5.04,19819,3.2,2.1,0.59,questionable
+Primates,Long-Lived,Homo sapiens,Human,9606,GCF_000001405.40,GRCh38.p14,Chromosome,2022-02-03,67.79,57.88,20054,122.5,62035.0,4.64,high
+Primates,Long-Lived,Pan troglodytes,Chimpanzee,9598,GCF_028858775.2,NHGRI_mPanTro3-v2.1_pri,Chromosome,2024-01-08,146.29,146.29,22543,68.0,44983.5,2.71,acceptable
+Primates,Short-Lived,Microcebus murinus,Gray mouse lemur,30608,GCF_040939455.1,M.murinus_Inina_mat1.0,Chromosome,2025-06-05,105.23,102.82,19994,18.2,64.8,1.97,acceptable
+Primates,Short-Lived,Callithrix jacchus,Common marmoset,9483,GCF_049354715.1,calJac240_pri,Chromosome,2025-04-08,141.93,137.13,21743,22.8,255.2,2.0,high
+Cetartiodactyla,Long-Lived,Balaenoptera musculus,Blue whale,9771,GCF_009873245.2,mBalMus1.pri.v3,Chromosome,2020-10-02,110.31,6.32,19686,110.0,136000000.0,1.28,acceptable
+Cetartiodactyla,Long-Lived,Tursiops truncatus,Bottlenose dolphin,9739,GCF_011762595.2,mTurTru1.mat.Y,Chromosome,2024-12-12,108.43,9.73,18550,51.6,200000.0,1.63,acceptable
+Cetartiodactyla,Short-Lived,Sus scrofa,Domestic pig,9823,GCF_054392235.1,Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0,Chromosome,2026-01-28,145.1,145.1,22080,27.0,130000.0,0.91,high
+Cetartiodactyla,Short-Lived,Ovis aries,Sheep,9940,GCF_016772045.2,ARS-UI_Ramb_v3.0,Chromosome,2023-07-20,101.27,43.18,21300,22.8,80000.0,0.83,high
+Afrotheria/Carnivora,Long-Lived,Loxodonta africana,African savanna elephant,9785,GCF_030014295.1,mLoxAfr1.hap2,Chromosome,2023-05-16,119.6,82.65,22303,65.0,4800000.0,1.27,acceptable
+Afrotheria/Carnivora,Long-Lived,Ursus arctos,Brown bear,9644,GCF_023065955.2,UrsArc2.0,Chromosome,2023-05-22,71.98,35.67,20319,40.0,277500.0,1.2,acceptable
+Afrotheria/Carnivora,Short-Lived,Mustela nivalis,Least weasel,36239,GCF_964662115.1,mMusNiv2.hap1.1,Chromosome,2024-12-23,115.39,1.16,20548,9.1,46.9,1.03,acceptable
+Afrotheria/Carnivora,Short-Lived,Mustela erminea,Stoat,36723,GCF_009829155.1,mMusErm1.Pri,Chromosome,2020-01-03,130.15,36.33,20934,12.5,110.3,1.25,acceptable
