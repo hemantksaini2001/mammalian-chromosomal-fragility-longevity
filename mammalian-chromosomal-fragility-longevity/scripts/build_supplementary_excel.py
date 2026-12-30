@@ -1159,7 +1159,7 @@ def main():
         wb,
         "S6f_kmin5_CBM_Moffett2026",
         "Table S6f. Matched k_min = 5 Null Filtering & Moffett-Di Pierro (2026) 2-Cut Correlated Breakage Model (CBM) Audit",
-        "4 benchmark species: Unfiltered RBM vs. k_min=5-filtered RBM (100 reps), 2-cut CBM (geom_mean=5..100, 100 reps), and Gamma FBM (CV=4.0, 7.9; 40 reps); KS compares simulated vs. observed block-length distributions.",
+        "4 benchmark species: Unfiltered RBM vs. k_min=5-filtered RBM (100 reps), 2-cut CBM (geom_mean=5..100, 100 reps), and i.i.d. Gamma slot-rate heterogeneity (CV=4.0, 7.9; 40 reps). Note: Obs_Med_Len/KS_Stat reflect unmerged Table S4 vs. merged simulated blocks (retained for audit only); interpret BRR columns.",
         s6f_df,
     )
     for rr in range(5, 5 + len(s6f_df)):

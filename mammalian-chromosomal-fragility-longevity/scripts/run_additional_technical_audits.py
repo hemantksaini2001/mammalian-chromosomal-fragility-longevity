@@ -480,11 +480,12 @@ def audit_4_5_saturation_and_taxonomic():
     idx_om = [sp_idx[s] for s in ord_means["Species"]]
     V_om = vcv_mcc[np.ix_(idx_om, idx_om)]
     X_om = np.column_stack([np.ones(len(ord_means)), ord_means["log_Life"], ord_means["log_Mass"], ord_means["log_Div"], ord_means["log_N50"]])
-    for ycol, lbl in [("log_dDCJ", "Order-Mean Collapsed (n=16): log10(dDCJ)"), ("BRR_k5", "Order-Mean Collapsed (n=16): BRR_k5")]:
+    n_ord_coll = len(ord_means)
+    for ycol, lbl in [("log_dDCJ", f"Order-Mean Collapsed (n={n_ord_coll}): log10(dDCJ)"), ("BRR_k5", f"Order-Mean Collapsed (n={n_ord_coll}): BRR_k5")]:
         r = fit_pgls_lambda(ord_means[ycol].values, X_om, V_om)
         b, s, pv = float(r["beta"][1]), float(r["se"][1]), float(r["p"][1])
         tax_rows.append({
-            "Test": lbl, "n_Species": 16, "Lambda": round(float(r["lambda"]), 4),
+            "Test": lbl, "n_Species": n_ord_coll, "Lambda": round(float(r["lambda"]), 4),
             "Beta": round(b, 4), "SE": round(s, 4),
             "CI95_Low": round(b - 1.96 * s, 4),
             "CI95_High": round(b + 1.96 * s, 4),
