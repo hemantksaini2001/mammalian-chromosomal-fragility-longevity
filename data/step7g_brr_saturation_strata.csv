@@ -1,0 +1,5 @@
+Divergence_Stratum,N_Species,Median_dDCJ_k5,Max_dDCJ_k5,Median_BRR_k5,Max_BRR_k5,N_BRR_gt_170,N_BRR_gt_175,N_BRR_gt_180
+<50 Myr,11,66.0,403,1.3814,1.8194,1,1,1
+50–80 Myr,30,214.0,319,1.6433,1.777,12,4,0
+80–100 Myr,88,141.0,283,1.497,1.7072,1,0,0
+>100 Myr (Metatheria/Prototheria),9,330.0,507,1.7375,1.8208,9,2,2

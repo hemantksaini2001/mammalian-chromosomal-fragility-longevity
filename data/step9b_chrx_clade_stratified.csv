@@ -1,0 +1,9 @@
+Clade,N_Species,N_Orders,ChrX_Inter_Breaks,Autosome_Inter_Breaks,ChrX_Intra_Breaks,Exposure_Offset,Raw_Pooled_IRR,Model_Method,Model_IRR,Model_IRR_95CI_Low,Model_IRR_95CI_High,Fold_Reduction,Fold_95CI_Low,Fold_95CI_High,P_Value,NB2_Alpha,TwoWay_Clust_IRR_95CI,OrderBoot_1000x_IRR_Fold_95CI
+All_Mammals,138,19,35,7683,636,Span_Mb,0.0838,NB2 Species FE (Sp-clustered),0.0864,0.0521,0.1433,11.58,6.98,19.21,2.5859634345878197e-21,0.3251,0.0857 (0.0532-0.1379),0.0838 (0.0419-0.1793); 11.93x (5.58-23.85x)
+All_Mammals,138,19,35,7683,636,Placed_Orthologs,0.1246,NB2 Species FE (Sp-clustered),0.1287,0.0766,0.2161,7.77,4.63,13.06,9.115740226219334e-15,0.4153,0.1251 (0.0767-0.2041),0.1246 (0.0628-0.2677); 8.03x (3.74-15.92x)
+Eutheria,129,14,21,6700,523,Span_Mb,0.0577,NB2 Species FE (Sp-clustered),0.0606,0.0291,0.1262,16.5,7.93,34.37,6.81176067954554e-14,0.296,0.0593 (0.0296-0.1190),0.0577 (0.0244-0.1445); 17.34x (6.92-40.91x)
+Eutheria,129,14,21,6700,523,Placed_Orthologs,0.085,NB2 Species FE (Sp-clustered),0.0887,0.0421,0.1869,11.28,5.35,23.76,1.8712652834002732e-10,0.4228,0.0842 (0.0415-0.1707),0.0850 (0.0364-0.2118); 11.76x (4.72-27.44x)
+Metatheria,7,4,10,519,78,Span_Mb,0.3545,NB2 Species FE (Sp-clustered),0.3444,0.2496,0.4751,2.9,2.1,4.01,8.487997247412195e-11,0.6651,0.3481 (0.2359-0.5138),N/A (4 orders)
+Metatheria,7,4,10,519,78,Placed_Orthologs,0.6198,NB2 Species FE (Sp-clustered),0.6214,0.4808,0.8031,1.61,1.25,2.08,0.00027778866043139447,0.5323,0.6290 (0.4363-0.9068),N/A (4 orders)
+Prototheria,2,1,4,464,35,Span_Mb,0.1586,NB2 Species FE (MLE SE; n=2),0.1548,0.0499,0.4804,6.46,2.08,20.05,0.001244695743747382,0.1561,N/A (n=2 species),N/A (1 orders)
+Prototheria,2,1,4,464,35,Placed_Orthologs,0.2406,NB2 Species FE (MLE SE; n=2),0.2392,0.083,0.6889,4.18,1.45,12.04,0.008039305629301498,0.0746,N/A (n=2 species),N/A (1 orders)
