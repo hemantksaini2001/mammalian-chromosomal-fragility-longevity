@@ -1,7 +1,0 @@
-Diagnostic,Value,Detail
-"Overdispersion LR Test (NB2 vs Poisson, Span_Mb)","LR = 2908.2, alpha = 1.0472",p < 1e-300; confirms severe overdispersion (Poisson Pearson chi2/df = 3.24)
-Species with 0 Chr X Inter-Chr Breaks (All 138),115/138 (83.3%),Eutheria: 115/129 (89.1%); Metatheria: 0/7; Prototheria: 0/2
-Clade x ChrX Interaction: Metatheria vs Eutheria (Orthologs),Ratio = 7.02x,"beta = +1.948, SE = 0.399, p = 1.0729e-06"
-Clade x ChrX Interaction: Prototheria vs Eutheria (Orthologs),Ratio = 2.70x,"beta = +0.993, SE = 0.380, p = 8.9740e-03"
-Metatheria XAR (Xp < 58 Mb) vs XCR (Xq >= 58 Mb) Exact Test,10/10 in XAR (0 in XCR),Exact one-sided binomial p = 5.0438e-05 (null XAR length share = 0.372; 95% Clopper-Pearson lower bound = 69.2%)
-"Eutheria Leave-One-Order-Out IRR Range (16 Orders, Orthologs)",IRR 0.0615-0.1110 (9.0x-16.3x),Most extreme drop: Pilosa (IRR=0.0615) to Rodentia (IRR=0.1110)

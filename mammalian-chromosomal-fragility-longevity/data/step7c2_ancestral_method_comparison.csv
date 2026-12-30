@@ -1,8 +1,0 @@
-Method,Markers,Missingness_Pct,Informative_Adjs,AncEuth_Adjs,AncMamm_Adjs,Euth_Linear_CARs,Euth_Conflicts_Resolved,Jaccard_vs_SignedFitch_Euth,Spearman_AncEuth_vs_SignedFitch,Spearman_Term_vs_SignedFitch
-"Unsigned Fitch (Baseline, 13,996)",13996,1.67,22999,13952,13035,,0,,0.99846,0.99811
-"Signed Fitch (13,996; {0,1} Ambiguous)",13996,1.67,24258,13935,12830,,0,1.0,1.0,1.0
-"Signed Sankoff 2:1 (Dollo-Weighted, 13,996)",13996,1.67,24258,14256,14958,,0,0.97748,0.9963,0.95041
-"Signed Linear CAR [DESCHRAMBLER/MGRA-Style] (13,996)",13996,1.67,24258,13920,12826,61.0,15,0.99892,0.99998,0.99751
-"Signed Sankoff 2:1 Linear CAR (13,996)",13996,1.67,24258,13952,13853,36.0,304,0.99663,0.99849,0.98744
-"Signed Fitch 100%-Core (3,559; Zero Missingness)",3559,0.0,5862,3517,3116,,0,,0.94674,0.87439
-"Signed Fitch Naive Missing=0 (13,996)",13996,1.67,24258,13882,12681,,0,0.9962,0.99902,0.99742
